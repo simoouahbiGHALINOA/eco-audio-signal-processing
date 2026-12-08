@@ -1,0 +1,12 @@
+[package]
+name = "eco-audio-signal-processing"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "eco_audio_signal_processing"
+path = "src/lib.rs"
+
+[[bin]]
+name = "eco-audio-signal-processing"
+path = "src/main.rs"
