@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-audio-signal-processing",
+  "iv": "Bn-Nw-btSHBfm84g",
+  "authTag": "1YfC2KMJHXW8SNMgyMCIvg",
+  "ciphertext": "TR9mFp3Hzmr-2LWJlu8m-ZeBiGMnXYpgVInL5VFk0uZbkk7kE08ighYZwocQAq2etuKup50sSnjxLoBTJkBkpbBYcznCB3yZLBBcqDWXeq84Wqv4EisXch-3gHVN76ekQgOVnIrGnFnY7vBMBH4eEF5L6b3UmXj4di2gmlzvXBtpLuwCUxz2qVhlru7V-aHjo8LoQCKUCREvLjjI8JaIyZjTLBcR8z_3spvDKdiSrBWo8iwoli-Pe-eIEI9HeQKjE4kJVZQK29JX5gshnExY6ykSAXdR-GiPHYQhkfMQdfNFz0IpbwKC12SIKW90DRPvnskZsiYFjkCAJhv1BQvUf7oqGMbyx5rQV81M52aEH7DpNdNVAowtWNbcbbTkr6jdFQcYqwmvBP-4bzrCEqQFWoMeYLDiJZQO3B-wWm8H3FfYI1ku5stwD0wsJmtYOxPPIc5wYUtzEQ2-4qtMQhSHTiTmWEgfuFvjz8JyznktgcWQnT2ywbbTnarc6ReFcBf5QWa1hJpbnBRicRnY-JYE-Nbw-TC1fqRu-q9NYfznLLsEHYcMsXUMMX2bYJjVpkFzYZ2Q1Ya3mOfp2kbJ_xnVhmljQUmJl3Z3SgtylLNbGnNttWSdiCmMgyA-CMkFDAo0Hl9Z6R11rcQAb5gUtGjl-k9qCEO6qEqpxNcffnG9X-HDmuJy7_Dcti2HthjLHKPHg6xQoxB-WBch_h4ex-564I3RfJ5K2EDI2sm8cDbrI2sVkar4i8Lx-CEcdtjuSGq0ngN6Syphsw",
+  "encryptedAt": "2026-12-11T05:12:59.549Z"
+}
