@@ -1,5 +1,5 @@
 {
-  "name": "eco-audio-signal-processing",
+  "name": "@eco/audio-signal-processing",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
